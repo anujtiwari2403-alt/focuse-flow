@@ -1,0 +1,6 @@
+{
+  "name": "FOCUSFLOW",
+  "description": "Bioluminescent precision focus timer, activity telemetry, goal tracking, and deep work analytics suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
